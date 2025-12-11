@@ -8,16 +8,16 @@ import { Component, signal } from '@angular/core';
 })
 export class LedControl {
 
-  estadoLed = signal(false);
+  estadoLed1 = signal(false);
 
   encender() {
-    this.estadoLed.set(true);
-    fetch("http://192.168.4.1/on"); // Arduino WiFi AP
+    this.estadoLed1.set(true);
+    fetch("http://172.16.100.7/led1/on"); // Arduino WiFi AP
   }
 
   apagar() {
-    this.estadoLed.set(false);
-    fetch("http://192.168.4.1/off");
+    this.estadoLed1.set(false);
+    fetch("http://172.16.100.7/led1/off");
   }
 
 }
