@@ -1,9 +1,9 @@
 import { Routes } from '@angular/router';
 import { InicioComponent } from './componentes/inicio/inicio.component';
-import { LedControl2Component } from './componentes/led-control2/led-control2.component';
-import { LedControl } from './componentes/led-control/led-control';
-import { LedControl3Component } from './componentes/led-control3/led-control3.component';
-import { LedControl4Component } from './componentes/led-control4/led-control4.component';
+import { LedControl2Component } from './componentes/Habitacion_pequeña/led-control2.component';
+import { LedControl } from './componentes/Sala_comedorled/led-control';
+import { LedControl3Component } from './componentes/Habitacion_grande/led-control3.component';
+import { LedControl4Component } from './componentes/Baño/led-control4.component';
 
 export const routes: Routes = [
     {
